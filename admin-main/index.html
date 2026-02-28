@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Главная админ‑панель</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="brand">Admin</div>
+      <div class="controls">
+        <label>API <input id="apiBase" placeholder="http://localhost:8000" /></label>
+        <button id="btnReload">Обновить</button>
+        <span id="status" class="status"></span>
+      </div>
+    </header>
+
+    <div class="layout">
+      <nav class="sidebar">
+        <button class="item active" data-page="orgs">
+          <span>Организации</span>
+        </button>
+        <!-- будущие пункты меню тут -->
+      </nav>
+      <main class="content">
+        <section id="page-orgs" class="page visible">
+          <h2>Организации</h2>
+          <div class="create">
+            <input id="orgName" placeholder="Название организации" />
+            <button id="btnCreate" class="primary">Создать</button>
+          </div>
+          <div id="orgsList" class="table"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+  </html>

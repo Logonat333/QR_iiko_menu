@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Админка клиента — Главная (Новости, Баннеры)</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <h1><span id="orgBrand">Админка клиента</span></h1>
+      <div class="env">
+        <label>
+          API:
+          <input id="apiBase" placeholder="http://localhost:8000" />
+        </label>
+        <label>
+          Admin Token:
+          <input id="adminToken" placeholder="Введите ADMIN_TOKEN" />
+        </label>
+        <button id="btnLoad">Загрузить</button>
+        <button id="btnSave" class="primary">Сохранить</button>
+        <span id="status" class="status"></span>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="panel">
+        <h2>Новости</h2>
+        <div id="newsList" class="list"></div>
+        <button id="btnAddNews" class="secondary">+ Добавить новость</button>
+      </section>
+
+      <section class="panel">
+        <h2>Баннеры</h2>
+        <div id="bannersList" class="list"></div>
+        <button id="btnAddBanner" class="secondary">+ Добавить баннер</button>
+      </section>
+
+      <section class="panel">
+        <h2>Превью главной</h2>
+        <div class="preview">
+          <div>
+            <h3>Баннеры</h3>
+            <div id="previewBanners" class="banners"></div>
+          </div>
+          <div>
+            <h3>Новости</h3>
+            <ul id="previewNews" class="news"></ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="admin.js"></script>
+  </body>
+  </html>
